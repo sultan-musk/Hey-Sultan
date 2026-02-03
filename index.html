@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sultan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #000; }
+        
+        .action-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.01) 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .action-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .action-card:active { transform: scale(0.96); }
+
+        /* Subtle animated border for the avatar */
+        .avatar-border {
+            background: linear-gradient(0deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0.1) 100%);
+            background-size: 200% 200%;
+            animation: borderFlow 4s linear infinite;
+        }
+
+        @keyframes borderFlow {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 0% 200%; }
+        }
+    </style>
+</head>
+<body class="h-screen flex items-center justify-center p-6 overflow-hidden">
+
+    <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-indigo-500/5 rounded-full blur-[160px]"></div>
+    </div>
+
+    <div class="z-10 w-full max-w-[340px] h-full max-h-[540px] flex flex-col items-stretch">
+        
+        <div class="text-center mb-12">
+            <div class="relative inline-block p-[1px] rounded-[2.2rem] avatar-border">
+                <div class="w-24 h-24 rounded-[2.1rem] overflow-hidden bg-black p-1">
+                    <img src="user.jpg" alt="Sultan" class="w-full h-full object-cover rounded-[1.8rem]">
+                </div>
+            </div>
+            <h1 class="mt-6 text-3xl font-extrabold text-white tracking-tight">Sultan</h1>
+            <p class="text-zinc-500 text-xs font-bold mt-2  tracking-[0.4em]">www.heySultan.in</p>
+        </div>
+
+        <div class="flex-grow space-y-4">
+            
+            <a href="https://insta.openinapp.co/ek4jk" class="action-card group flex items-center p-5 rounded-[2rem]">
+                <div class="w-12 h-12 rounded-2xl bg-zinc-900/50 flex items-center justify-center border border-white/5 group-hover:border-pink-500/30 transition-all">
+                    <i class='bx bxl-instagram text-2xl text-zinc-400 group-hover:text-pink-500'></i>
+                </div>
+                <div class="ml-4">
+                    <span class="block text-white font-bold text-lg">Instagram</span>
+                    <span class="text-[10px] text-zinc-600 font-bold tracking-widest uppercase">Portfolio</span>
+                </div>
+                <i class='bx bx-right-top-arrow-circle ml-auto text-zinc-700 text-xl group-hover:text-white transition-colors'></i>
+            </a>
+
+            <a href="https://telegram.openinapp.co/b88mg" class="action-card group flex items-center p-5 rounded-[2rem]">
+                <div class="w-12 h-12 rounded-2xl bg-zinc-900/50 flex items-center justify-center border border-white/5 group-hover:border-sky-400/30 transition-all">
+                    <i class='bx bxl-telegram text-2xl text-zinc-400 group-hover:text-sky-400'></i>
+                </div>
+                <div class="ml-4">
+                    <span class="block text-white font-bold text-lg">Telegram</span>
+                    <span class="text-[10px] text-zinc-600 font-bold tracking-widest uppercase">Channel</span>
+                </div>
+                <i class='bx bx-right-top-arrow-circle ml-auto text-zinc-700 text-xl group-hover:text-white transition-colors'></i>
+            </a>
+
+            <a href="https://wa.openinapp.co/vll2d" class="action-card group flex items-center p-5 rounded-[2rem]">
+                <div class="w-12 h-12 rounded-2xl bg-zinc-900/50 flex items-center justify-center border border-white/5 group-hover:border-emerald-400/30 transition-all">
+                    <i class='bx bxl-whatsapp text-2xl text-zinc-400 group-hover:text-emerald-400'></i>
+                </div>
+                <div class="ml-4">
+                    <span class="block text-white font-bold text-lg">WhatsApp</span>
+                    <span class="text-[10px] text-zinc-600 font-bold tracking-widest uppercase">Secure</span>
+                </div>
+                <i class='bx bx-right-top-arrow-circle ml-auto text-zinc-700 text-xl group-hover:text-white transition-colors'></i>
+            </a>
+
+        </div>
+
+        <div class="mt-auto pt-8 text-center">
+            <p class="text-[10px] text-zinc-800 font-black tracking-[0.6em] uppercase">Made By Sultan</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
